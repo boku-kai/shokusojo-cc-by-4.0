@@ -1,0 +1,117 @@
+{
+ "id": "w225",
+ "repo": "shokusojo-cc-by-4.0",
+ "repository": "https://github.com/boku-kai/shokusojo-cc-by-4.0",
+ "title": "蜀素帖",
+ "writer": "米芾",
+ "script": "行書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-s000071",
+   "title": "宋米芾蜀素帖 卷 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000071_%E5%AE%8B%E7%B1%B3%E8%8A%BE%E8%9C%80%E7%B4%A0%E5%B8%96_%E5%8D%B7.pdf",
+   "credit": "宋米芾蜀素帖 卷。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故書000071 宋米芾蜀素帖 卷」から)",
+   "frames": [
+    {
+     "file": "books/npm-s000071/images/003.jpg",
+     "thumb": "books/npm-s000071/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      1150,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/004.jpg",
+     "thumb": "books/npm-s000071/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      3058,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/005.jpg",
+     "thumb": "books/npm-s000071/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      3058,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/006.jpg",
+     "thumb": "books/npm-s000071/thumbs/006.jpg",
+     "page": "006.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      3058,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/007.jpg",
+     "thumb": "books/npm-s000071/thumbs/007.jpg",
+     "page": "007.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      3058,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/008.jpg",
+     "thumb": "books/npm-s000071/thumbs/008.jpg",
+     "page": "008.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      60,
+      3058,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-s000071/images/009.jpg",
+     "thumb": "books/npm-s000071/thumbs/009.jpg",
+     "page": "009.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      2300,
+      60,
+      758,
+      1960
+     ]
+    }
+   ]
+  }
+ ]
+}
